@@ -1,0 +1,62 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.yolomedia.app-mergeDebugResources-37:/values-night-v8/values-night-v8.xml",
+            "map": [
+                {
+                    "source": "/home/ubuntu/.gradle/caches/transforms-3/9756fab58daf3b55028a539310104216/transformed/appcompat-1.6.1/res/values-night-v8/values-night-v8.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,125,209,293,389,491,593,687",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "120,204,288,384,486,588,682,771"
+                    },
+                    "to": {
+                        "startLines": "10,11,12,13,14,15,16,28",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "618,688,772,856,952,1054,1156,2011",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "683,767,851,947,1049,1151,1245,2095"
+                    }
+                },
+                {
+                    "source": "/home/ubuntu/yolomedia/app/src/main/res/values-night/themes.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "102",
+                        "endLines": "12",
+                        "endColumns": "12",
+                        "endOffsets": "862"
+                    },
+                    "to": {
+                        "startLines": "17",
+                        "startColumns": "4",
+                        "startOffsets": "1250",
+                        "endLines": "27",
+                        "endColumns": "12",
+                        "endOffsets": "2006"
+                    }
+                },
+                {
+                    "source": "/home/ubuntu/yolomedia/app/src/main/res/values-night/colors.xml",
+                    "from": {
+                        "startLines": "2,7,8,9,4,3,5,6",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,387,447,503,165,105,243,313",
+                        "endColumns": "49,59,55,69,77,59,69,73",
+                        "endOffsets": "100,442,498,568,238,160,308,382"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "100,150,210,266,336,414,474,544",
+                        "endColumns": "49,59,55,69,77,59,69,73",
+                        "endOffsets": "145,205,261,331,409,469,539,613"
+                    }
+                }
+            ]
+        }
+    ]
+}

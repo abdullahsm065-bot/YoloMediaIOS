@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light palette -->
+    <color name="bg_light">#FFFFFFFF</color>
+    <color name="surface_light">#FFF4F6FB</color>
+    <color name="surface_elevated_light">#FFFFFFFF</color>
+    <color name="text_primary_light">#FF0B1220</color>
+    <color name="text_secondary_light">#FF5A6478</color>
+    <color name="divider_light">#14000000</color>
+    <color name="glass_light">#CCFFFFFF</color>
+    <color name="glass_stroke_light">#33FFFFFF</color>
+
+    <!-- Dark palette (deep navy) -->
+    <color name="bg_dark">#FF0A0F1F</color>
+    <color name="surface_dark">#FF10172A</color>
+    <color name="surface_elevated_dark">#FF16203A</color>
+    <color name="text_primary_dark">#FFEAF0FF</color>
+    <color name="text_secondary_dark">#FF9FB1D8</color>
+    <color name="divider_dark">#1AFFFFFF</color>
+    <color name="glass_dark">#B3111A33</color>
+    <color name="glass_stroke_dark">#33A5C2FF</color>
+
+    <!-- Brand -->
+    <color name="accent_blue">#FF2F80ED</color>
+    <color name="accent_neon">#FF4AA3FF</color>
+    <color name="accent_purple">#FF7C5CFF</color>
+    <color name="accent_pink">#FFFF5C8A</color>
+    <color name="accent_teal">#FF26D3B4</color>
+    <color name="accent_amber">#FFFFB020</color>
+
+    <color name="scrim_dark">#AA000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

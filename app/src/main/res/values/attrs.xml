@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="yoloAccent" format="color" />
+
+    <declare-styleable name="GlassPanel">
+        <attr name="glassCornerRadius" format="dimension" />
+        <attr name="glassTintColor" format="color" />
+        <attr name="glassStrokeColor" format="color" />
+        <attr name="glassStrokeWidth" format="dimension" />
+        <attr name="glassBlurRadius" format="float" />
+        <attr name="glassElevationShadow" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="LiquidButton">
+        <attr name="lbText" format="string" />
+        <attr name="lbIcon" format="reference" />
+        <attr name="lbPrimary" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="GlassBottomNav">
+        <attr name="gnbStyle" format="enum">
+            <enum name="floating" value="0" />
+            <enum name="compact" value="1" />
+            <enum name="fixed" value="2" />
+        </attr>
+    </declare-styleable>
+</resources>

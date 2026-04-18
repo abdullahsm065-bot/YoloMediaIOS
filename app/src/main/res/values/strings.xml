@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YoloMedia</string>
+
+    <!-- Tabs -->
+    <string name="tab_videos">Videos</string>
+    <string name="tab_gallery">Gallery</string>
+    <string name="tab_safe">Safe</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="action_back">Back</string>
+    <string name="action_more">More</string>
+    <string name="action_search">Search</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_details">Details</string>
+    <string name="action_share">Share</string>
+    <string name="action_move_to_safe">Move to Safe</string>
+    <string name="action_remove_from_reels">Remove from Reel folder</string>
+    <string name="action_mark_as_reel">Mark as Reel folder</string>
+    <string name="action_unmark_reel">Unmark Reel folder</string>
+
+    <!-- Empty states -->
+    <string name="empty_no_videos">No videos found</string>
+    <string name="empty_no_images">No photos found</string>
+    <string name="empty_no_safe">Your Safe is empty</string>
+    <string name="empty_permission">Grant media access to see your library</string>
+    <string name="empty_grant">Grant access</string>
+    <string name="empty_locked">Locked — tap to authenticate</string>
+
+    <!-- Safe -->
+    <string name="safe_title">Safe Vault</string>
+    <string name="safe_enter_pin">Enter PIN</string>
+    <string name="safe_confirm_pin">Confirm PIN</string>
+    <string name="safe_set_pin">Set a PIN to protect your Safe</string>
+    <string name="safe_use_biometric">Use biometric</string>
+    <string name="safe_new_folder">New folder</string>
+    <string name="safe_folder_name_hint">Folder name</string>
+    <string name="safe_unlock">Unlock</string>
+    <string name="pin_mismatch">PINs do not match</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">Follow system</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_accent">Accent color</string>
+    <string name="settings_animations">Animations</string>
+    <string name="settings_bottom_bar">Bottom bar style</string>
+    <string name="settings_bar_floating">Floating</string>
+    <string name="settings_bar_compact">Compact</string>
+    <string name="settings_bar_fixed">Fixed</string>
+    <string name="settings_grid_toggle">Use grid layout</string>
+    <string name="settings_haptics">Haptic feedback</string>
+    <string name="settings_sounds">Subtle sounds</string>
+    <string name="settings_media">Media</string>
+    <string name="settings_sort">Sort by</string>
+    <string name="settings_sort_name">Name</string>
+    <string name="settings_sort_date">Date</string>
+    <string name="settings_sort_size">Size</string>
+
+    <!-- Player -->
+    <string name="player_play">Play</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_fullscreen">Fullscreen</string>
+    <string name="player_volume">Volume</string>
+    <string name="player_brightness">Brightness</string>
+
+    <!-- Reels -->
+    <string name="reels_title">Reels</string>
+    <string name="reels_empty">Mark any folder as a Reel folder to start a vertical feed</string>
+</resources>

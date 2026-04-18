@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.yolomedia.app-mergeDebugResources-38:/layout/fragment_gallery.xml",
+        "source": "com.yolomedia.app-main-41:/layout/fragment_gallery.xml"
+    },
+    {
+        "merged": "com.yolomedia.app-mergeDebugResources-38:/layout/item_reel.xml",
+        "source": "com.yolomedia.app-main-41:/layout/item_reel.xml"
+    },
+    {
+        "merged": "com.yolomedia.app-mergeDebugResources-38:/layout/activity_main.xml",
+        "source": "com.yolomedia.app-main-41:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.yolomedia.app-mergeDebugResources-38:/layout/item_safe_media.xml",
+        "source": "com.yolomedia.app-main-41:/layout/item_safe_media.xml"
+    },
+    {
+        "merged": "com.yolomedia.app-mergeDebugResources-38:/layout/item_video.xml",
+        "source": "com.yolomedia.app-main-41:/layout/item_video.xml"
+    },
+    {
+        "merged": "com.yolomedia.app-mergeDebugResources-38:/layout/fragment_safe.xml",
+        "source": "com.yolomedia.app-main-41:/layout/fragment_safe.xml"
+    },
+    {
+        "merged": "com.yolomedia.app-mergeDebugResources-38:/layout/fragment_settings.xml",
+        "source": "com.yolomedia.app-main-41:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.yolomedia.app-mergeDebugResources-38:/layout/activity_video_player.xml",
+        "source": "com.yolomedia.app-main-41:/layout/activity_video_player.xml"
+    },
+    {
+        "merged": "com.yolomedia.app-mergeDebugResources-38:/layout/item_video_folder.xml",
+        "source": "com.yolomedia.app-main-41:/layout/item_video_folder.xml"
+    },
+    {
+        "merged": "com.yolomedia.app-mergeDebugResources-38:/layout/item_safe_folder.xml",
+        "source": "com.yolomedia.app-main-41:/layout/item_safe_folder.xml"
+    },
+    {
+        "merged": "com.yolomedia.app-mergeDebugResources-38:/layout/activity_safe_folder.xml",
+        "source": "com.yolomedia.app-main-41:/layout/activity_safe_folder.xml"
+    },
+    {
+        "merged": "com.yolomedia.app-mergeDebugResources-38:/layout/item_image.xml",
+        "source": "com.yolomedia.app-main-41:/layout/item_image.xml"
+    },
+    {
+        "merged": "com.yolomedia.app-mergeDebugResources-38:/layout/activity_image_viewer.xml",
+        "source": "com.yolomedia.app-main-41:/layout/activity_image_viewer.xml"
+    },
+    {
+        "merged": "com.yolomedia.app-mergeDebugResources-38:/layout/fragment_videos.xml",
+        "source": "com.yolomedia.app-main-41:/layout/fragment_videos.xml"
+    },
+    {
+        "merged": "com.yolomedia.app-mergeDebugResources-38:/layout/activity_reels.xml",
+        "source": "com.yolomedia.app-main-41:/layout/activity_reels.xml"
+    }
+]
